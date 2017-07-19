@@ -261,3 +261,38 @@ https://www.experts-exchange.com/questions/28587998/Powershell-require-at-least-
 
 Format:
 https://github.com/zloeber/FormatPowershellCode
+
+# How to upgrade powershell 4.0
+
+1. Download and Install the full package 4.5.1 here
+
+https://www.microsoft.com/en-us/download/details.aspx?id=40779
+
+2. Checking for update if needed
+
+3. Download and Install the update package here:
+
+Go to : https://www.microsoft.com/en-us/download/details.aspx?id=40855
+
+Click "Download" then stick on: `Windows6.1-KB2819745-x64-MultiPkg.msu` and Next
+
+!!! Mention on what OS (x32 or x64) you are using
+
+4. Restart the machine if it requires 
+
+# How to install AD cmdlets
+
+Command lines:
+
+    `Import-Module ServerManager`
+
+    `Add-WindowsFeature RSAT-AD-PowerShell`
+
+    `Install-windowsfeature -name AD-Domain-Services –IncludeManagementTools`
+
+    `Import-module ActiveDirectory`
+
+
+# To see who is logged on:
+
+    `query user /server:SERVERNAME`
