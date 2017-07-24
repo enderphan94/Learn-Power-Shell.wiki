@@ -305,3 +305,5 @@ This attribute appears in entries that have been modified using the protocol (e.
 More: https://tools.ietf.org/html/rfc4512
 
 This attribute is not replicated. If we want want to query the latest values, we should scan on every each DC's and get the maximum number which means the latest date time values.
+
+ModifyTimestamp is marked as Constructed Attribute (effectively an alias for whenChanged) 
