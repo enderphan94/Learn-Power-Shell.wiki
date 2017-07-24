@@ -298,6 +298,9 @@ Command lines:
     `query user /server:SERVERNAME`
 
 # Anatomy LDAP Attributes
+Useful Links: 
+
+    - http://www.selfadsi.org/
 
 1. Modifytimestamp
 This attribute appears in entries that have been modified using the protocol (e.g., using the Modify operation).  The value is the time the entry was last modified.
