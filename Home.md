@@ -296,3 +296,11 @@ Command lines:
 # To see who is logged on:
 
     `query user /server:SERVERNAME`
+
+# Anatomy LDAP Attributes
+
+1. Modifytimestamp
+This attribute appears in entries that have been modified using the protocol (e.g., using the Modify operation).  The value is the time the entry was last modified.
+More: https://tools.ietf.org/html/rfc4512
+
+This attribute is not replicated. If we want want to query the latest values, we should scan on every each DC's and get the maximum number which means the latest date time values.
