@@ -253,6 +253,7 @@ CSV:
 http://www.jhouseconsulting.com/2014/01/06/script-to-create-a-report-on-useraccountcontrol-flags-1088
 
 UserAccountControl:
+http://www.selfadsi.org/ads-attributes/user-userAccountControl.htm
 
 http://www.netvision.com/ad_useraccountcontrol.php
 
