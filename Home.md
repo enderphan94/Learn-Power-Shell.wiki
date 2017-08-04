@@ -309,6 +309,7 @@ This attribute is not replicated. If we want want to query the latest values, we
 
 ModifyTimestamp is marked as Constructed Attribute (effectively an alias for whenChanged) 
 
+
 2. PASSWD_CANT_CHANGE Flag in userAccountControl (Caution: This bit does not work as expected!)
 
 flag ADS_UF_PASSWD_CANT_CHANGE (0x40) in userAccountControl attribute meanwhile it can’t be queried correctly if improper configuration is set for this flag which means the "user cannot change password" is determined by the access control entry on the user account rather than the ADS_UF_PASSWD_CANT_CHANGE (0x40) bit in the userAccountControl attribute.
