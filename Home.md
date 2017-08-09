@@ -327,7 +327,7 @@ More here: http://www.jonathanmedd.net/2011/09/powershell-v3-creating-objects-wi
 For example:
 
 ```html
-<p> 
+
 $TestAddMember = {
 (0..5000) | ForEach-Object {$CustomObject = New-Object psobject
 $CustomObject | Add-Member -Name "Name" -Value "Test Name"
@@ -336,5 +336,16 @@ $CustomObject
 }
 }
 Measure-Command $TestAddMember | Format-Table TotalSeconds -Autosize
-</p>
+
 ```
+This takes 28 second to complete
+
+```html
+$TestProperty = {
+(0..5000) | ForEach-Object {[pscustomobject]@{Name = "Test Name"; ID = $_}}
+}
+Measure-Command $TestPSCustomObject | Format-Table TotalSeconds -Autosize
+
+```
+
+This takes 0,9 second to complete with less typing
