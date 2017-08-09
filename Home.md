@@ -317,3 +317,24 @@ flag ADS_UF_PASSWD_CANT_CHANGE (0x40) in userAccountControl attribute meanwhile 
 More: http://ldapwiki.com/wiki/User-Account-Control%20Attribute
 
 http://www.selfadsi.org/ads-attributes/user-userAccountControl.htm#UF_PASSWD_CANT_CHANGE
+
+# Acceleration 
+
+* Creating the object with [psCustomObject] helps to speed up the code in powershell, less typing as well :))
+
+More here: http://www.jonathanmedd.net/2011/09/powershell-v3-creating-objects-with-pscustomobject-its-fast.html
+
+For example:
+
+```html
+<p> 
+$TestAddMember = {
+(0..5000) | ForEach-Object {$CustomObject = New-Object psobject
+$CustomObject | Add-Member -Name "Name" -Value "Test Name"
+$CustomObject | Add-Member -Name "ID" -Value $_
+$CustomObject
+}
+}
+Measure-Command $TestAddMember | Format-Table TotalSeconds -Autosize
+</p>
+```
