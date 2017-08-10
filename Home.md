@@ -349,3 +349,20 @@ Measure-Command $TestPSCustomObject | Format-Table TotalSeconds -Autosize
 ```
 
 This takes 0,9 second to complete with less typing
+
+
+* Where cmdlets
+
+```html
+$file.Where({$_.ProcessName -match "winlogon"})
+measure-command {$file.Where({$_.ProcessName -match "winlogon"})} |select -ExpandProperty totalmilliseconds
+
+===> 3.8481 sec
+```
+
+```html
+$file |? ({$_.ProcessName -match "winlogon"})
+measure-command {$file |? ({$_.ProcessName -match "winlogon"})} |select -ExpandProperty totalmilliseconds
+
+===> 9.6128 sec
+```
