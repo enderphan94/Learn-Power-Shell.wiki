@@ -352,17 +352,18 @@ This takes 0,9 second to complete with less typing
 
 
 * Where cmdlets
-
+1.
 ```html
 $file.Where({$_.ProcessName -match "winlogon"})
 measure-command {$file.Where({$_.ProcessName -match "winlogon"})} |select -ExpandProperty totalmilliseconds
 
 ===> 3.8481 sec
 ```
-
+2.
 ```html
 $file |? ({$_.ProcessName -match "winlogon"})
 measure-command {$file |? ({$_.ProcessName -match "winlogon"})} |select -ExpandProperty totalmilliseconds
 
 ===> 9.6128 sec
 ```
+- Reason: Because the [1] does not use the pipe line "|", it's a great functionality but it's really slow. 
