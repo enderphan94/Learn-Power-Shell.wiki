@@ -367,3 +367,7 @@ measure-command {$file |? ({$_.ProcessName -match "winlogon"})} |select -ExpandP
 ===> 9.6128 sec
 ```
 _Reason: Because the [1] does not use the pipe line "|", it's a great functionality but it's really slow_
+
+# Tips and Tricks
+
+* Last command: ```html $$ ```
