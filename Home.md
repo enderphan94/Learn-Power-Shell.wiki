@@ -370,4 +370,4 @@ _Reason: Because the [1] does not use the pipe line "|", it's a great functional
 
 # Tips and Tricks
 
-* Last command: ```html $$ ```
+* Last command: ``` $$ ```
