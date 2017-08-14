@@ -303,7 +303,8 @@ Useful Links:  http://www.selfadsi.org/
 
 - LastLogonTimeStamp and Lastlogon
 
-**`LastLogonTimeStamp` : replicated **
+**`LastLogonTimeStamp` : replicated**
+
 **`Lastlogon`: Non-replicated**
 
 It is important to note that the intended purpose of the lastLogontimeStamp attribute to help identify inactive computer and user accounts. The lastLogon attribute is not designed to provide real time logon information. With default settings in place the lastLogontimeStamp will be 9-14 days behind the current date
