@@ -382,3 +382,5 @@ _Reason: Because the [1] does not use the pipe line "|", it's a great functional
     `$$ `
 * Find Command: 
     `Get-Command *csv* `
+* Get-adgroup:
+    `Get-ADGroupMember 'Domain Admins' | Get-ADUser -Properties sAMAccountName|select sAMAccountName`
