@@ -384,3 +384,6 @@ _Reason: Because the [1] does not use the pipe line "|", it's a great functional
     `Get-Command *csv* `
 * Get-adgroup:
     `Get-ADGroupMember 'Domain Admins' | Get-ADUser -Properties sAMAccountName|select sAMAccountName`
+
+* tofileTime()
+    `(get-date "Wednesday, July 12, 2017 7:10:52 PM").tofiletime()`
