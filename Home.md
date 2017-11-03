@@ -310,6 +310,7 @@ Useful Links:  http://www.selfadsi.org/
 It is important to note that the intended purpose of the lastLogontimeStamp attribute to help identify inactive computer and user accounts. The lastLogon attribute is not designed to provide real time logon information. With default settings in place the lastLogontimeStamp will be 9-14 days behind the current date
 
 - Modifytimestamp
+
 This attribute appears in entries that have been modified using the protocol (e.g., using the Modify operation).  The value is the time the entry was last modified.
 More: https://tools.ietf.org/html/rfc4512
 
@@ -325,6 +326,8 @@ flag ADS_UF_PASSWD_CANT_CHANGE (0x40) in userAccountControl attribute meanwhile 
 More: http://ldapwiki.com/wiki/User-Account-Control%20Attribute
 
 http://www.selfadsi.org/ads-attributes/user-userAccountControl.htm#UF_PASSWD_CANT_CHANGE
+
+- LockoutTime
 
 # Acceleration 
 
