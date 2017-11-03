@@ -329,6 +329,10 @@ http://www.selfadsi.org/ads-attributes/user-userAccountControl.htm#UF_PASSWD_CAN
 
 - LockoutTime
 
+http://www.selfadsi.org/ads-attributes/user-userAccountControl.htm
+
+If you are currently connected with a user object via LDAP, you can also examine the attribute msDS-User-Account-Control-Computed. In contrast to the userAccountControl, this shows you in the UF_LOCKOUT whether an account is actually deleted. However, it is a constructed attribute so that it cannot be used as a filter criterion in LDAP search operations.
+
 # Acceleration 
 
 * Creating the object with [psCustomObject] helps to speed up the code in powershell, less typing as well :))
