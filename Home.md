@@ -333,6 +333,34 @@ http://www.selfadsi.org/ads-attributes/user-userAccountControl.htm
 
 If you are currently connected with a user object via LDAP, you can also examine the attribute msDS-User-Account-Control-Computed. In contrast to the userAccountControl, this shows you in the UF_LOCKOUT whether an account is actually deleted. However, it is a constructed attribute so that it cannot be used as a filter criterion in LDAP search operations.
 
+- Get-WMIObject
+
+Setting DCOM Security to Allow a User to Access a Computer Remotely
+Security in WMI is related to connecting to a WMI namespace. WMI uses DCOM to handle remote calls. One reason for failure to connect to a remote computer is due to a DCOM failure (error "DCOM Access Denied" decimal -2147024891 or hex 0x80070005). For more information about DCOM security in WMI for C++ applications, see Setting Client Application Process Security. 
+
+You can configure DCOM settings for WMI using the DCOM Config utility (DCOMCnfg.exe) found in Administrative Tools in Control Panel. This utility exposes the settings that enable certain users to connect to the computer remotely through DCOM. Members of the Administrators group are allowed to remotely connect to the computer by default. With this utility you can set the security to start, access, and configure the WMI service.
+The following procedure describes how to grant DCOM remote startup and activation permissions for certain users and groups. If Computer A is connecting remotely to Computer B, you can set these permissions on Computer B to allow a user or group that is not part of the Administrators group on Computer B to execute DCOM startup and activation calls on Computer B.
+
+To grant DCOM remote launch and activation permissions for a user or group
+
+1. Click `Start` , click `Run` , type `DCOMCNFG` , and then click OK.
+
+2. In the Component Services dialog box, expand Component Services, expand Computers, and then right-click My Computer and click Properties.
+
+3. In the My Computer Properties dialog box, click the COM Security tab.
+
+4. Under Launch and Activation Permissions, click Edit Limits.
+
+5. In the Launch Permission dialog box, follow these steps if your name or your group does not appear in the Groups or user names list: In the Launch Permission dialog box, click Add.
+
+6. In the Select Users, Computers, or Groups dialog box, add your name and the group in the Enter the object names to select box, and then click OK.
+
+7. In the Launch Permission dialog box, select your user and group in the Group or user names box. In the Allow column under Permissions for User, select Remote Launch and select Remote Activation, and then click OK.
+
+The following procedure describes how to grant DCOM remote access permissions for certain users and groups. If Computer A is connecting remotely to Computer B, you can set these permissions on Computer B to allow a user or group that is not part of the Administrators group on Computer B to connect to Computer B.
+
+More here https://msdn.microsoft.com/en-us/library/aa393266.aspx
+
 # Acceleration 
 
 * Creating the object with [psCustomObject] helps to speed up the code in powershell, less typing as well :))
