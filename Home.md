@@ -422,3 +422,9 @@ _Reason: Because the [1] does not use the pipe line "|", it's a great functional
 
 * tofileTime()
     `(get-date "Wednesday, July 12, 2017 7:10:52 PM").tofiletime()`
+
+* String Encryption
+
+    `$Secure = Read-Host -AsSecureString`
+
+    `$Encrypted = ConvertFrom-SecureString -SecureString $Secure`
