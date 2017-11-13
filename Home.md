@@ -361,6 +361,20 @@ The following procedure describes how to grant DCOM remote access permissions fo
 
 More here https://msdn.microsoft.com/en-us/library/aa393266.aspx
 
+# How to expand the WMI Root Nodes from Domain
+
+Providing DCOM permission on multiple machines can be done by applying group policy 
+> security settings for DCOM
+computer configuration > windows settings > security settings > Local policies > 
+Security options > DCOM : Machine launch restrictions
+Please check the following link, that is what we need to do:
+
+Securing a Remote WMI Connection
+http://msdn.microsoft.com/en-us/library/aa393266%28VS.85%29.aspx
+ 
+Connecting Through Windows Firewall
+http://msdn.microsoft.com/en-us/library/aa389286%28VS.85%29.aspx
+
 # Acceleration 
 
 * Creating the object with [psCustomObject] helps to speed up the code in powershell, less typing as well :))
