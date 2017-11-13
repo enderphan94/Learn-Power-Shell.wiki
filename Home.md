@@ -445,7 +445,7 @@ _Reason: Because the [1] does not use the pipe line "|", it's a great functional
 
 # ERROR HANDELING
 
-    `ERROR: The underlying connection was closed: An unexpected error occurred on a receive`
+**ERROR: The underlying connection was closed: An unexpected error occurred on a receive**
 
 ```
 add-type @"
