@@ -442,3 +442,24 @@ _Reason: Because the [1] does not use the pipe line "|", it's a great functional
     `$Secure = Read-Host -AsSecureString`
 
     `$Encrypted = ConvertFrom-SecureString -SecureString $Secure`
+
+# ERROR HANDELING
+
+    `ERROR: The underlying connection was closed: An unexpected error occurred on a receive`
+
+```
+add-type @"
+using System.Net;
+using System.Security.Cryptography.X509Certificates;
+public class TrustAllCertsPolicy : ICertificatePolicy {
+    public bool CheckValidationResult(
+        ServicePoint srvPoint, X509Certificate certificate,
+        WebRequest request, int certificateProblem) {
+        return true;
+    }
+}
+"@
+$AllProtocols = [System.Net.SecurityProtocolType]'Ssl3,Tls,Tls11,Tls12'
+[System.Net.ServicePointManager]::SecurityProtocol = $AllProtocols
+[System.Net.ServicePointManager]::CertificatePolicy = New-Object TrustAllCertsPolicy
+```
