@@ -442,6 +442,9 @@ _Reason: Because the [1] does not use the pipe line "|", it's a great functional
     `$Secure = Read-Host -AsSecureString`
 
     `$Encrypted = ConvertFrom-SecureString -SecureString $Secure`
+* Groups commands
+
+    `whoami /groups`
 
 # ERROR HANDELING
 
