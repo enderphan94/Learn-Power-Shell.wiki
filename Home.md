@@ -285,18 +285,18 @@ Click "Download" then stick on: `Windows6.1-KB2819745-x64-MultiPkg.msu` and Next
 
 Command lines:
 
-    `Import-Module ServerManager`
+    Import-Module ServerManager
 
-    `Add-WindowsFeature RSAT-AD-PowerShell`
+    Add-WindowsFeature RSAT-AD-PowerShell
 
-    `Install-windowsfeature -name AD-Domain-Services –IncludeManagementTools`
+    Install-windowsfeature -name AD-Domain-Services –IncludeManagementTools
 
-    `Import-module ActiveDirectory`
+    Import-module ActiveDirectory
 
 
 # To see who is logged on:
 
-    `query user /server:SERVERNAME`
+    query user /server:SERVERNAME
 
 # Anatomy LDAP Attributes
 Useful Links:  http://www.selfadsi.org/
@@ -469,3 +469,7 @@ $AllProtocols = [System.Net.SecurityProtocolType]'Ssl3,Tls,Tls11,Tls12'
 [System.Net.ServicePointManager]::CertificatePolicy = New-Object TrustAllCertsPolicy
 }
 ```
+
+# Stupid MS
+
+https://social.technet.microsoft.com/Forums/Lync/en-US/114e5747-dfe9-45af-8020-3255cc77e094/no-value-when-querying-whencreated-and-useraccountcontrol-via-getaduser-powershell-or?forum=winserverDS
